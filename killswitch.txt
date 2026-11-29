@@ -1,0 +1,2 @@
+killswitch: control_pipe_fd = 241, libubt = '/data/app/~~0-7cAwpvG2KvSQJAeHZXzw==/com.eltechs.ed-AozEjmxFGSvzkWIychK2EQ==/lib/arm/libubt.so'
+killswitch triggered

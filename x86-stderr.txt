@@ -1,0 +1,629 @@
+argv = ['libubt'; '--vfs-kind'; 'guest-first'; '--path-prefix'; '/data/user/0/com.eltechs.ed/files/image'; '--vpaths-list'; '/data/user/0/com.eltechs.ed/files/image/.exagear/vpaths-list'; '-f'; '/home/TechBravo/.wine/run.sh'; '--fork-controller'; 'ua:.exagear-tracker-app12'; '--ipc-emul-server'; 'ua:com.eltechs.ed'; '--tmp-dir'; '/data/user/0/com.eltechs.ed/files/image/.exagear/tmp'; '--vfs-hacks=tlsasws,tsi,spd,'; '--socket-path-suffix'; 'ed'; '--ubt-executable'; '/data/app/~~0-7cAwpvG2KvSQJAeHZXzw==/com.eltechs.ed-AozEjmxFGSvzkWIychK2EQ==/lib/arm/libubt.so'; '--ubt-loader'; '/data/app/~~0-7cAwpvG2KvSQJAeHZXzw==/com.eltechs.ed-AozEjmxFGSvzkWIychK2EQ==/lib/arm/libelfloader.so'; '--'; '/home/TechBravo/.wine/run.sh'; 'eval "env WINEPREFIX="/home/TechBravo/.wine" wine explorer /desktop=shell,1920x1080 C:\\\\Program\\ Files\\\\Sonic\\ Foundry\\\\Vegas\\ 4.0\\\\vegas40.exe  "'; ]
+envp = ['HOME=/home/TechBravo/'; 'WINEPREFIX=/home/TechBravo/.wine'; 'LC_ALL=es_ES.utf8'; 'DISPLAY=:12'; 'AXS_SOUND_SERVER_PORT=/tmp/.sound/AS12'; 'AXS_DSOUND_SERVER_PORT=/tmp/.sound/DS12'; ]
+cwd = '/storage/emulated/0/Download'
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001000 not handled
+0028:fixme:msvideo:DrawDibBegin wFlags == 0x00001000 not handled
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+shm_open() failed: Function not implemented
+ALSA lib seq.c:935:(snd_seq_open_noupdate) Unknown SEQ default
+0028:err:winediag:MIDIMAP_drvOpen No software synthesizer midi port found, Midi sound output probably won't work.
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:err:shell:SHGetFileInfoW pidl is null!
+0028:err:twain:twain_add_onedriver Failed to load TWAIN Source sane.ds
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:fixme:msvideo:DrawDibRealize (0x2, 0x24014b, 0), stub
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:fixme:devenum:DEVENUM_ICreateDevEnum_CreateClassEnumerator Category {cc7bfb41-f175-11d1-a392-00e0291f3959} not found
+0028:fixme:win:RegisterDeviceNotificationA (hwnd=0x2002a, filter=0x33f910,flags=0x00000000) returns a fake device notification handle!
+0028:fixme:wtsapi:WTSRegisterSessionNotification Stub 0x2002a 0x00000000
+0028:fixme:devenum:DEVENUM_ICreateDevEnum_CreateClassEnumerator Category {cc7bfb41-f175-11d1-a392-00e0291f3959} not found
+0028:fixme:msvideo:DrawDibRealize (0x2, 0x8005d, 0), stub
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215dee8) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215dee8) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215dd74) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215ccbc) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215ccbc) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166900,0x00000010,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166900,0x00000020,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166898,0x00000010,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166898,0x00000020,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x164e38,0x00000010,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x164e38,0x00000020,0x215cc88) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x1677a8,0x00000010,0x215dea0) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x1677a8,0x00000020,0x215dea0) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x1677a8,0x00000010,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x1677a8,0x00000020,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x1677a8,0x00000010,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x1677a8,0x00000020,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x1677a8,0x00000010,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x1677a8,0x00000020,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x1677a8,0x00000010,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x1677a8,0x00000020,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x1677a8,0x00000010,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x1677a8,0x00000020,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166bc8,0x00000010,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166bc8,0x00000020,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation stub info_class SYSTEM_PROCESSOR_PERFORMANCE_INFORMATION
+002b:fixme:ntdll:NtQuerySystemInformation (0x00000021,0x166bc8,0x00000010,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation (0x0000002d,0x166bc8,0x00000020,0x215dd2c) stub
+002b:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_INTERRUPT_INFORMATION
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+002b:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:devenum:DEVENUM_ICreateDevEnum_CreateClassEnumerator Category {cc7bfb41-f175-11d1-a392-00e0291f3959} not found
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:fixme:msvideo:DrawDibRealize (0x2, 0x5003e, 0), stub
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0038:err:wininet:open_http_connection create_netconn failed: 12029
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:keyboard:X11DRV_ActivateKeyboardLayout 0x40a040a, 0000: semi-stub!
+0028:fixme:msvideo:DrawDibRealize (0x2, 0x5003e, 0), stub
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:reg:RegQueryInfoKeyA security argument not supported.
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibRealize (0x2, 0x101cd, 0), stub
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+Xlib:  extension "SHAPE" missing on display ":12".
+017d:fixme:nstc:NSTC2_fnSetControlStyle2 mask & style (0x00000004) contains unsupported style(s): 0x00000004
+Xlib:  extension "SHAPE" missing on display ":12".
+017d:fixme:shell:IShellBrowser_fnSendControlMsg stub, 0x1243c0 (2, 1026, a003, 0, 0x33f4fc)
+017d:fixme:shell:IShellBrowser_fnSendControlMsg stub, 0x1243c0 (2, 1026, a004, 1, 0x33f4fc)
+017d:fixme:shell:IShellBrowser_fnSendControlMsg stub, 0x1243c0 (2, 1025, a003, 1, 0x33f4fc)
+017d:fixme:shell:IShellBrowser_fnSendControlMsg stub, 0x1243c0 (2, 1025, a004, 1, 0x33f4fc)
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibRealize (0x2, 0x5003e, 0), stub
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:fixme:msvideo:DrawDibRealize (0x2, 0x5003e, 0), stub
+Xlib:  extension "SHAPE" missing on display ":12".
+Xlib:  extension "SHAPE" missing on display ":12".
+0028:fixme:msvideo:DrawDibRealize (0x2, 0x5003e, 0), stub
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
+0028:fixme:msvideo:DrawDibDraw wFlags == 0x00001200 not handled
